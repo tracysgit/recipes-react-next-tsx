@@ -11,6 +11,32 @@
   ],
   "recipes": [
     {
+      "name": "Roasted Kabocha Squash and Herb Salad",
+      "name_slug": "roasted-kabocha-squash",
+      "category": "sides",
+      "tags": "squash, vinaigrette",
+      "ingredients": "<a href=\"/pdfs/sides_roasted-kabocha-squash.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline hover:no-underline\">View recipe in PDF <span className=\"sr-only\">: opens in a new window</span></a>",
+      "directions": "",
+      "source": "Milk Street",
+      "source_link": "https://www.177milkstreet.com/recipes/roasted-kabocha-squash-herb-salad",
+      "servings": "6-8",
+      "image": "sides_roasted-kabocha-squash.jpg",
+      "image_fullrecipe": ""
+    },
+    {
+      "name": "Ragù Bolognese",
+      "name_slug": "ragu-bolognese",
+      "category": "entrees",
+      "tags": "pasta, tomatoes, sauce",
+      "ingredients": "<a href=\"/pdfs/entrees_ragu-bolognese.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline hover:no-underline\">View recipe in PDF <span className=\"sr-only\">: opens in a new window</span></a>",
+      "directions": "",
+      "source": "Milk Street",
+      "source_link": "https://www.177milkstreet.com/recipes/ragu-bolognese",
+      "servings": "6-8",
+      "image": "entrees_ragu-bolognese.webp",
+      "image_fullrecipe": ""
+    },
+    {
       "name": "Mushroom Burgers",
       "name_slug": "mushroom-burgers",
       "category": "entrees",
